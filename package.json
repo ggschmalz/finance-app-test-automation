@@ -1,0 +1,20 @@
+{
+  "name": "finance-app-automation",
+  "version": "1.0.0",
+  "description": "E2E Playwright Automation with AAA Architecture and Page Object Model",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.9.0",
+    "typescript": "^5.6.3"
+  },
+  "dependencies": {
+    "playwright": "^1.64.1"
+  }
+}

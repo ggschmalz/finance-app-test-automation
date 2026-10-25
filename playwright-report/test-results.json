@@ -4,8 +4,7 @@
       "C:\\Program Files\\nodejs\\node.exe",
       "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\node_modules\\@playwright\\test\\cli.js",
       "test",
-      "tests",
-      "--ui"
+      "--list"
     ],
     "configFile": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\playwright.config.ts",
     "rootDir": "C:/Users/guilh/OneDrive/Documentos/TCC/finance-app-test-automation/tests",
@@ -18,18 +17,14 @@
     "grep": {},
     "grepInvert": null,
     "maxFailures": 0,
-    "metadata": {
-      "actualWorkers": 1
-    },
+    "metadata": {},
     "preserveOutput": "always",
     "projects": [
       {
         "outputDir": "C:/Users/guilh/OneDrive/Documentos/TCC/finance-app-test-automation/test-results",
         "repeatEach": 1,
         "retries": 0,
-        "metadata": {
-          "actualWorkers": 1
-        },
+        "metadata": {},
         "id": "chromium",
         "name": "chromium",
         "testDir": "C:/Users/guilh/OneDrive/Documentos/TCC/finance-app-test-automation/tests",
@@ -47,9 +42,7 @@
         "outputDir": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results",
         "repeatEach": 1,
         "retries": 0,
-        "metadata": {
-          "actualWorkers": 1
-        },
+        "metadata": {},
         "name": "chromium",
         "testDir": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\tests",
         "snapshotDir": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\tests",
@@ -58,11 +51,7 @@
         "timeout": 30000,
         "use": {
           "baseURL": "http://localhost:5173",
-          "trace": {
-            "mode": "on",
-            "sources": false,
-            "live": true
-          },
+          "trace": "retain-on-failure",
           "screenshot": "only-on-failure",
           "video": "retain-on-failure",
           "actionTimeout": 10000,
@@ -143,28 +132,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 3245,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:32:21.779Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\auth-US-AUT---Autenticação-cbdc2-otão-de-autenticação-Google-chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "d748ac400d08b85935ef-da368866b759637152ef",
@@ -183,28 +152,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2639,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:32:25.838Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\auth-US-AUT---Autenticação-0ae9e-n-ao-acessar-rota-protegida-chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "d748ac400d08b85935ef-db0f0ba777131edaae1e",
@@ -223,28 +172,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2065,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:32:28.685Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\auth-US-AUT---Autenticação-d206b-s-e-redirecionar-para-login-chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "d748ac400d08b85935ef-29367452626f3acc0a42",
@@ -263,28 +192,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1914,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:32:30.920Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\auth-US-AUT---Autenticação-715e2--da-tela-de-espera-Waiting--chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "d748ac400d08b85935ef-74249166d16b9c98bddd",
@@ -303,28 +212,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 4140,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:32:33.050Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\auth-US-AUT---Autenticação-09969-vadas-após-logout-concluído-chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "d748ac400d08b85935ef-65a2684b376cf52b4efc",
@@ -360,28 +249,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2463,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:32:37.505Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\dashboard-US-DSH---Dashboa-c9b9b-s-Despesas-e-Total-Líquido--chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "90cda532ab82d274b30b-485319145f56b9b86ea1",
@@ -400,28 +269,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1965,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:32:40.162Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\dashboard-US-DSH---Dashboa-29aaf-íquido-Receitas---Despesas--chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "90cda532ab82d274b30b-4dc1a5bc55f07149afef",
@@ -440,28 +289,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2024,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:32:42.303Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\dashboard-US-DSH---Dashboa-8147b-nálise-pelo-seletor-de-anos-chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "90cda532ab82d274b30b-ae3011c23cd0ecc9886a",
@@ -480,28 +309,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1888,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:32:44.501Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\dashboard-US-DSH---Dashboa-31c1c-para-Dólar-Americano-e-Euro-chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "90cda532ab82d274b30b-0cf193175a6efe533b22",
@@ -537,28 +346,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2234,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:32:46.588Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\settings-US-CFG---Customiz-a3552-ar-e-alternar-o-Modo-Escuro-chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "d877ffdf71ec720167ae-b7b3a129632215042e7a",
@@ -577,28 +366,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2016,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:32:49.003Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\settings-US-CFG---Customiz-ebe5b-sonalizada-Lavanda-e-Verde--chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "d877ffdf71ec720167ae-dd5d824f919f0c043cee",
@@ -617,28 +386,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2885,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:32:51.182Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\settings-US-CFG---Customiz-af28c-ais-após-recarregamento-F5--chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "d877ffdf71ec720167ae-e6c09f07c8721d639c8a",
@@ -657,28 +406,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1994,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:32:54.288Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\settings-US-CFG---Customiz-bbcf6-lvar-no-armazenamento-local-chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "d877ffdf71ec720167ae-850ab7a802384a5865af",
@@ -714,28 +443,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1890,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:32:56.449Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\transactions-US-TRN---Gest-acbf9--clicar-no-botão-de-criação-chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "78b059fa1bcc48924caf-d84a127a8b20ddc72b0e",
@@ -754,28 +463,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1989,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:32:58.493Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\transactions-US-TRN---Gest-0c226-transação-com-dados-válidos-chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "78b059fa1bcc48924caf-235b970c06d883936626",
@@ -794,28 +483,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1941,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:33:00.642Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\transactions-US-TRN---Gest-59afe-e-através-do-campo-de-busca-chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "78b059fa1bcc48924caf-59188502d158018af4c2",
@@ -834,28 +503,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2083,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:33:02.738Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\transactions-US-TRN---Gest-52389-ões-não-salvas-Dirty-State--chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "78b059fa1bcc48924caf-087bf6c7e8ccbc94ec85",
@@ -874,28 +523,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2331,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:33:05.010Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\transactions-US-TRN---Gest-ed6b3--for-cancelado-pelo-usuário-chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "78b059fa1bcc48924caf-b5566c9c7f5c70e11b8c",
@@ -931,28 +560,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1864,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:33:07.819Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\users-US-USR---Controle-de-b5882-nte-UNASSIGNED-para-waiting-chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "7d08affc2ce055c80dfd-a97e9d8362c29a57c319",
@@ -971,28 +580,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1928,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:33:09.819Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\users-US-USR---Controle-de-a200b--pendente-na-tela-de-espera-chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "7d08affc2ce055c80dfd-a9d177d9b44c0ab84e42",
@@ -1011,28 +600,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1830,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:33:11.898Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\users-US-USR---Controle-de-ddc41-board-para-usuário-pendente-chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "7d08affc2ce055c80dfd-021af438d95ecf552ac5",
@@ -1051,28 +620,8 @@
                   "expectedStatus": "passed",
                   "projectId": "chromium",
                   "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 31,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 1920,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-25T00:33:13.890Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "trace",
-                          "contentType": "application/zip",
-                          "path": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results\\users-US-USR---Controle-de-46de1-ágina-de-gestão-de-usuários-chromium\\trace.zip"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "expected"
+                  "results": [],
+                  "status": "skipped"
                 }
               ],
               "id": "7d08affc2ce055c80dfd-b5ab5039e61ac16b78a7",
@@ -1087,10 +636,10 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-10-25T00:32:20.772Z",
-    "duration": 55377.86300000548,
-    "expected": 22,
-    "skipped": 0,
+    "startTime": "2026-10-25T11:10:20.838Z",
+    "duration": 64.19499999999994,
+    "expected": 0,
+    "skipped": 22,
     "unexpected": 0,
     "flaky": 0
   }

@@ -25,6 +25,17 @@ export class LoginPage extends BasePage {
   }
 
   async isGoogleButtonVisible(): Promise<boolean> {
-    return await this.googleLoginButton.isVisible();
+    if (await this.googleLoginButton.isVisible()) {
+      return true;
+    }
+    // Google Identity Services (GSI) renders the button inside an iframe in production
+    try {
+      const googleIframeButton = this.page.frameLocator('iframe').locator('button, div[role="button"]').first();
+      await googleIframeButton.waitFor({ state: 'visible', timeout: 5000 });
+      return true;
+    } catch {
+      const iframe = this.page.locator('iframe[src*="google"], iframe[id*="gsi"], iframe');
+      return await iframe.first().isVisible();
+    }
   }
 }

@@ -140,7 +140,7 @@ finance-app-test-automation/
 - **Node.js:** Versão `18.x` ou `20.x` (LTS recomendada).
 - **Gerenciador de Pacotes:** `npm` (v9+ ou v10+).
 - **Navegador:** Chromium (gerenciado automaticamente pelo Playwright).
-- **Aplicação Frontend:** A aplicação `finance-app-frontend` deve estar em execução em `http://localhost:5173`.
+- **Aplicação Frontend:** A aplicação em produção no domínio oficial `https://monetizai.app.br/` (ou localmente em `http://localhost:5173` via variável de ambiente).
 
 ### 2. Instalação das Dependências
 
@@ -159,10 +159,10 @@ npx playwright install --with-deps chromium
 
 ### 3. Variáveis de Ambiente
 
-A suíte conecta por padrão em `http://localhost:5173`. Caso o frontend esteja rodando em outra porta ou ambiente remoto, configure a variável `BASE_URL`:
+A suíte conecta por padrão no domínio oficial `https://monetizai.app.br/`. Caso deseje executar contra o ambiente local ou outro endereço, configure a variável `BASE_URL`:
 
 ```bash
-# Linux / macOS
+# Linux / macOS (apontando para ambiente local)
 export BASE_URL="http://localhost:5173"
 
 # Windows (PowerShell)
@@ -273,7 +273,7 @@ export default defineConfig({
     ['list']
   ],
   use: {
-    baseURL: process.env.BASE_URL || 'http://localhost:5173',
+    baseURL: process.env.BASE_URL || 'https://monetizai.app.br',
     trace: 'retain-on-failure',      // Salva snapshot completo da execução em falhas
     screenshot: 'only-on-failure', // Captura imagem exata da tela no momento do erro
     video: 'retain-on-failure',      // Grava o vídeo da execução que resultou em erro

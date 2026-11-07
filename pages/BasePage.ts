@@ -18,6 +18,7 @@ export abstract class BasePage {
   readonly headerAvatar: Locator;
   readonly navDashboardLink: Locator;
   readonly navTransactionsLink: Locator;
+  readonly navCreditCardsLink: Locator;
   readonly navSettingsLink: Locator;
   readonly navUsersLink: Locator;
 
@@ -31,6 +32,7 @@ export abstract class BasePage {
     // Sidebar / Navigation links
     this.navDashboardLink = page.locator('nav a, aside a').filter({ hasText: /dashboard|painel/i });
     this.navTransactionsLink = page.locator('nav a, aside a').filter({ hasText: /transações|transactions/i });
+    this.navCreditCardsLink = page.locator('nav a, aside a').filter({ hasText: /cartão de crédito|cartoes|credit card/i });
     this.navSettingsLink = page.locator('nav a, aside a').filter({ hasText: /configurações|settings/i });
     this.navUsersLink = page.locator('nav a, aside a').filter({ hasText: /usuários|users/i });
   }
@@ -119,6 +121,43 @@ export abstract class BasePage {
           body: JSON.stringify([
             { id: 1, email: 'admin@finance.com', name: 'Admin Master', role: 'ADMIN' },
             { id: 2, email: 'joao@finance.com', name: 'João Santos', role: 'STANDARD' }
+          ])
+        });
+      } else if (url.includes('/credit-cards/invoices/')) {
+        await route.fulfill({
+          status: 200,
+          contentType: 'application/json',
+          body: JSON.stringify([
+            {
+              id: 'inv-1',
+              description: 'Fatura Dezembro 2026',
+              due_date: '2026-12-10',
+              is_paid: false,
+              total_amount: 1250.0,
+              transactions: [
+                { id: 'tx-1', invoice: 'inv-1', description: 'Supermercado', amount: 800.0, category: 'Alimentação', date: '2026-11-20' },
+                { id: 'tx-2', invoice: 'inv-1', description: 'Restaurante', amount: 450.0, category: 'Alimentação', date: '2026-11-25' }
+              ]
+            },
+            {
+              id: 'inv-2',
+              description: 'Fatura Novembro 2026',
+              due_date: '2026-11-10',
+              is_paid: true,
+              total_amount: 800.0,
+              transactions: [
+                { id: 'tx-3', invoice: 'inv-2', description: 'Combustível', amount: 800.0, category: 'Transporte', date: '2026-10-15' }
+              ]
+            }
+          ])
+        });
+      } else if (url.includes('/credit-cards/transactions/')) {
+        await route.fulfill({
+          status: 200,
+          contentType: 'application/json',
+          body: JSON.stringify([
+            { id: 'tx-1', invoice: 'inv-1', description: 'Supermercado', amount: 800.0, category: 'Alimentação', date: '2026-11-20' },
+            { id: 'tx-2', invoice: 'inv-1', description: 'Restaurante', amount: 450.0, category: 'Alimentação', date: '2026-11-25' }
           ])
         });
       } else if (url.includes('/transactions/')) {

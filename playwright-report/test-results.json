@@ -1,14 +1,17 @@
 {
   "config": {
     "argv": [
-      "C:\\Program Files\\nodejs\\node.exe",
-      "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\node_modules\\@playwright\\test\\cli.js",
-      "test"
+      "/opt/hostedtoolcache/node/20.20.2/x64/bin/node",
+      "/home/runner/work/finance-app-frontend/finance-app-frontend/finance-app-test-automation/node_modules/.bin/playwright",
+      "test",
+      "credit_cards.spec.ts",
+      "-g",
+      "\\[US-CRD-01\\] Deve abrir o modal de nova fatura e exibir campos de descrição e vencimento"
     ],
-    "configFile": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\playwright.config.ts",
-    "rootDir": "C:/Users/guilh/OneDrive/Documentos/TCC/finance-app-test-automation/tests",
+    "configFile": "/home/runner/work/finance-app-frontend/finance-app-frontend/finance-app-test-automation/playwright.config.ts",
+    "rootDir": "/home/runner/work/finance-app-frontend/finance-app-frontend/finance-app-test-automation/tests",
     "failOnFlakyTests": false,
-    "forbidOnly": false,
+    "forbidOnly": true,
     "fullyParallel": false,
     "globalSetup": null,
     "globalTeardown": null,
@@ -17,20 +20,64 @@
     "grepInvert": null,
     "maxFailures": 0,
     "metadata": {
+      "ci": {
+        "commitHref": "https://github.com/ggschmalz/finance-app-frontend/commit/2d59e7208e3fc8ddc6e8d18d33cb759502e9c24c",
+        "commitHash": "2d59e7208e3fc8ddc6e8d18d33cb759502e9c24c",
+        "buildHref": "https://github.com/ggschmalz/finance-app-frontend/actions/runs/42433832120"
+      },
+      "gitCommit": {
+        "shortHash": "a92320f",
+        "hash": "a92320f15c7c7e35e3229f53a544c5f029e28fec",
+        "subject": "fix(e2e): prevent strict mode violation on duplicate invoice card",
+        "body": "fix(e2e): prevent strict mode violation on duplicate invoice card\n",
+        "author": {
+          "name": "Guilherme Schmalz",
+          "email": "guilherme_schmalz@hotmail.com",
+          "time": 1794098288000
+        },
+        "committer": {
+          "name": "Guilherme Schmalz",
+          "email": "guilherme_schmalz@hotmail.com",
+          "time": 1794098288000
+        },
+        "branch": "feat/testes-cartao-de-credito"
+      },
       "actualWorkers": 1
     },
     "preserveOutput": "always",
     "projects": [
       {
-        "outputDir": "C:/Users/guilh/OneDrive/Documentos/TCC/finance-app-test-automation/test-results",
+        "outputDir": "/home/runner/work/finance-app-frontend/finance-app-frontend/finance-app-test-automation/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/ggschmalz/finance-app-frontend/commit/2d59e7208e3fc8ddc6e8d18d33cb759502e9c24c",
+            "commitHash": "2d59e7208e3fc8ddc6e8d18d33cb759502e9c24c",
+            "buildHref": "https://github.com/ggschmalz/finance-app-frontend/actions/runs/42433832120"
+          },
+          "gitCommit": {
+            "shortHash": "a92320f",
+            "hash": "a92320f15c7c7e35e3229f53a544c5f029e28fec",
+            "subject": "fix(e2e): prevent strict mode violation on duplicate invoice card",
+            "body": "fix(e2e): prevent strict mode violation on duplicate invoice card\n",
+            "author": {
+              "name": "Guilherme Schmalz",
+              "email": "guilherme_schmalz@hotmail.com",
+              "time": 1794098288000
+            },
+            "committer": {
+              "name": "Guilherme Schmalz",
+              "email": "guilherme_schmalz@hotmail.com",
+              "time": 1794098288000
+            },
+            "branch": "feat/testes-cartao-de-credito"
+          },
           "actualWorkers": 1
         },
         "id": "chromium",
         "name": "chromium",
-        "testDir": "C:/Users/guilh/OneDrive/Documentos/TCC/finance-app-test-automation/tests",
+        "testDir": "/home/runner/work/finance-app-frontend/finance-app-frontend/finance-app-test-automation/tests",
         "testIgnore": [],
         "testMatch": [
           "**/*.@(spec|test).?(c|m)[jt]s?(x)"
@@ -42,20 +89,42 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\test-results",
+        "outputDir": "/home/runner/work/finance-app-frontend/finance-app-frontend/finance-app-test-automation/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/ggschmalz/finance-app-frontend/commit/2d59e7208e3fc8ddc6e8d18d33cb759502e9c24c",
+            "commitHash": "2d59e7208e3fc8ddc6e8d18d33cb759502e9c24c",
+            "buildHref": "https://github.com/ggschmalz/finance-app-frontend/actions/runs/42433832120"
+          },
+          "gitCommit": {
+            "shortHash": "a92320f",
+            "hash": "a92320f15c7c7e35e3229f53a544c5f029e28fec",
+            "subject": "fix(e2e): prevent strict mode violation on duplicate invoice card",
+            "body": "fix(e2e): prevent strict mode violation on duplicate invoice card\n",
+            "author": {
+              "name": "Guilherme Schmalz",
+              "email": "guilherme_schmalz@hotmail.com",
+              "time": 1794098288000
+            },
+            "committer": {
+              "name": "Guilherme Schmalz",
+              "email": "guilherme_schmalz@hotmail.com",
+              "time": 1794098288000
+            },
+            "branch": "feat/testes-cartao-de-credito"
+          },
           "actualWorkers": 1
         },
         "name": "chromium",
-        "testDir": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\tests",
-        "snapshotDir": "C:\\Users\\guilh\\OneDrive\\Documentos\\TCC\\finance-app-test-automation\\tests",
+        "testDir": "/home/runner/work/finance-app-frontend/finance-app-frontend/finance-app-test-automation/tests",
+        "snapshotDir": "/home/runner/work/finance-app-frontend/finance-app-frontend/finance-app-test-automation/tests",
         "testIgnore": [],
         "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
         "timeout": 30000,
         "use": {
-          "baseURL": "https://monetizai.app.br",
+          "baseURL": "http://localhost:5173",
           "trace": "retain-on-failure",
           "screenshot": "only-on-failure",
           "video": "retain-on-failure",
@@ -114,20 +183,20 @@
   },
   "suites": [
     {
-      "title": "auth.spec.ts",
-      "file": "auth.spec.ts",
+      "title": "credit_cards.spec.ts",
+      "file": "credit_cards.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [],
       "suites": [
         {
-          "title": "US-AUT - Autenticação e Controle de Sessão",
-          "file": "auth.spec.ts",
-          "line": 11,
+          "title": "US-CRD - Gestão de Cartões de Crédito e Faturas",
+          "file": "credit_cards.spec.ts",
+          "line": 18,
           "column": 6,
           "specs": [
             {
-              "title": "[US-AUT-01] Deve renderizar a tela de login com o botão de autenticação Google",
+              "title": "[US-CRD-01] Deve abrir o modal de nova fatura e exibir campos de descrição e vencimento",
               "ok": true,
               "tags": [],
               "tests": [
@@ -142,12 +211,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3442,
+                      "duration": 1117,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-10-31T01:11:25.047Z",
+                      "startTime": "2026-11-08T01:23:06.414Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -155,791 +224,9 @@
                   "status": "expected"
                 }
               ],
-              "id": "d748ac400d08b85935ef-da368866b759637152ef",
-              "file": "auth.spec.ts",
-              "line": 18,
-              "column": 7
-            },
-            {
-              "title": "[US-AUT-01] Deve redirecionar usuários não autenticados para /login ao acessar rota protegida",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 3178,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:11:28.892Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "d748ac400d08b85935ef-db0f0ba777131edaae1e",
-              "file": "auth.spec.ts",
-              "line": 31,
-              "column": 7
-            },
-            {
-              "title": "[US-AUT-03 - Cenário 1] Deve realizar logout a partir do cabeçalho, expurgar tokens e redirecionar para /login",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2648,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:11:32.081Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "d748ac400d08b85935ef-29367452626f3acc0a42",
-              "file": "auth.spec.ts",
-              "line": 43,
-              "column": 7
-            },
-            {
-              "title": "[US-AUT-03 - Cenário 2] Deve permitir logout a partir da tela de espera (Waiting)",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2508,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:11:34.767Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "d748ac400d08b85935ef-74249166d16b9c98bddd",
-              "file": "auth.spec.ts",
-              "line": 67,
-              "column": 7
-            },
-            {
-              "title": "[US-AUT-03 - Cenário 3] Deve impedir acesso a rotas privadas após logout concluído",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 4734,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:11:37.284Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "d748ac400d08b85935ef-65a2684b376cf52b4efc",
-              "file": "auth.spec.ts",
-              "line": 88,
-              "column": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "dashboard.spec.ts",
-      "file": "dashboard.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [],
-      "suites": [
-        {
-          "title": "US-DSH - Dashboard Financeiro e Indicadores",
-          "file": "dashboard.spec.ts",
-          "line": 9,
-          "column": 6,
-          "specs": [
-            {
-              "title": "[US-DSH-01 - Cenário 1] Deve renderizar os 3 cartões de indicadores anuais (Receitas, Despesas e Total Líquido)",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2435,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:11:42.035Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "90cda532ab82d274b30b-485319145f56b9b86ea1",
-              "file": "dashboard.spec.ts",
-              "line": 21,
-              "column": 7
-            },
-            {
-              "title": "[US-DSH-01 - Cenário 2] Deve garantir a integridade contábil do balanço anual (Total Líquido = Receitas - Despesas)",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2408,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:11:44.479Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "90cda532ab82d274b30b-4dc1a5bc55f07149afef",
-              "file": "dashboard.spec.ts",
-              "line": 31,
-              "column": 7
-            },
-            {
-              "title": "[US-DSH-01 - Cenário 3] Deve permitir alternância do ano de análise pelo seletor de anos",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2474,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:11:46.898Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "90cda532ab82d274b30b-ae3011c23cd0ecc9886a",
-              "file": "dashboard.spec.ts",
-              "line": 47,
-              "column": 7
-            },
-            {
-              "title": "[US-DSH-03] Deve exibir cotações cambiais em tempo real para Dólar Americano e Euro",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2525,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:11:49.383Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "90cda532ab82d274b30b-0cf193175a6efe533b22",
-              "file": "dashboard.spec.ts",
-              "line": 59,
-              "column": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "settings.spec.ts",
-      "file": "settings.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [],
-      "suites": [
-        {
-          "title": "US-CFG - Customização e Preferências",
-          "file": "settings.spec.ts",
-          "line": 9,
-          "column": 6,
-          "specs": [
-            {
-              "title": "[US-CFG-01 - Cenário 1] Deve ativar e alternar o Modo Escuro",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2509,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:11:51.924Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "d877ffdf71ec720167ae-b7b3a129632215042e7a",
-              "file": "settings.spec.ts",
-              "line": 21,
-              "column": 7
-            },
-            {
-              "title": "[US-CFG-01 - Cenário 2] Deve aplicar paleta de cores personalizada (Lavanda e Verde)",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2594,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:11:54.442Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "d877ffdf71ec720167ae-dd5d824f919f0c043cee",
-              "file": "settings.spec.ts",
-              "line": 36,
-              "column": 7
-            },
-            {
-              "title": "[US-CFG-01 - Cenário 3] Deve persistir preferências visuais após recarregamento (F5)",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 3924,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:11:57.046Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "d877ffdf71ec720167ae-e6c09f07c8721d639c8a",
-              "file": "settings.spec.ts",
-              "line": 54,
-              "column": 7
-            },
-            {
-              "title": "[US-CFG-02] Deve alterar a moeda e idioma do sistema e salvar no armazenamento local",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2515,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:12:00.978Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "d877ffdf71ec720167ae-850ab7a802384a5865af",
-              "file": "settings.spec.ts",
-              "line": 68,
-              "column": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "transactions.spec.ts",
-      "file": "transactions.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [],
-      "suites": [
-        {
-          "title": "US-TRN - Gestão de Transações Financeiras",
-          "file": "transactions.spec.ts",
-          "line": 9,
-          "column": 6,
-          "specs": [
-            {
-              "title": "[US-TRN-01] Deve abrir o modal de nova transação ao clicar no botão de criação",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2468,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:12:03.509Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "78b059fa1bcc48924caf-d84a127a8b20ddc72b0e",
-              "file": "transactions.spec.ts",
-              "line": 24,
-              "column": 7
-            },
-            {
-              "title": "[US-TRN-01] Deve preencher o formulário de transação com dados válidos",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2680,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:12:05.987Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "78b059fa1bcc48924caf-235b970c06d883936626",
-              "file": "transactions.spec.ts",
-              "line": 35,
-              "column": 7
-            },
-            {
-              "title": "[US-TRN-05] Deve filtrar a listagem de transações dinamicamente através do campo de busca",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2429,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:12:08.677Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "78b059fa1bcc48924caf-59188502d158018af4c2",
-              "file": "transactions.spec.ts",
-              "line": 51,
-              "column": 7
-            },
-            {
-              "title": "[US-TRN-06] Deve disparar modal de confirmação ao tentar fechar formulário com alterações não salvas (Dirty State)",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2612,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:12:11.115Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "78b059fa1bcc48924caf-087bf6c7e8ccbc94ec85",
-              "file": "transactions.spec.ts",
-              "line": 63,
-              "column": 7
-            },
-            {
-              "title": "[US-TRN-06] Deve reter os dados preenchidos quando o descarte for cancelado pelo usuário",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2637,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:12:13.738Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "78b059fa1bcc48924caf-b5566c9c7f5c70e11b8c",
-              "file": "transactions.spec.ts",
-              "line": 80,
-              "column": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "users.spec.ts",
-      "file": "users.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [],
-      "suites": [
-        {
-          "title": "US-USR - Controle de Acesso e Gestão de Usuários",
-          "file": "users.spec.ts",
-          "line": 10,
-          "column": 6,
-          "specs": [
-            {
-              "title": "[US-USR-01 - Cenário 1] Deve redirecionar automaticamente usuário pendente (UNASSIGNED) para /waiting",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2371,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:12:16.394Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "7d08affc2ce055c80dfd-a97e9d8362c29a57c319",
-              "file": "users.spec.ts",
-              "line": 12,
-              "column": 7
-            },
-            {
-              "title": "[US-USR-01 - Cenário 2] Deve exibir dados informativos e status pendente na tela de espera",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2373,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:12:18.773Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "7d08affc2ce055c80dfd-a9d177d9b44c0ab84e42",
-              "file": "users.spec.ts",
+              "id": "84de5c70910012d87b18-2b942f2d34ed3ea89f70",
+              "file": "credit_cards.spec.ts",
               "line": 30,
-              "column": 7
-            },
-            {
-              "title": "[US-USR-01 - Cenário 3] Deve bloquear tentativa de navegação direta para /dashboard para usuário pendente",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2418,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:12:21.155Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "7d08affc2ce055c80dfd-021af438d95ecf552ac5",
-              "file": "users.spec.ts",
-              "line": 49,
-              "column": 7
-            },
-            {
-              "title": "[US-USR-02] Deve permitir que um Administrador acesse a página de gestão de usuários",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 2491,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-10-31T01:12:23.582Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "7d08affc2ce055c80dfd-b5ab5039e61ac16b78a7",
-              "file": "users.spec.ts",
-              "line": 63,
               "column": 7
             }
           ]
@@ -949,9 +236,9 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-10-31T01:11:24.339Z",
-    "duration": 61926.272,
-    "expected": 22,
+    "startTime": "2026-11-08T01:23:05.690Z",
+    "duration": 2000.605,
+    "expected": 1,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0

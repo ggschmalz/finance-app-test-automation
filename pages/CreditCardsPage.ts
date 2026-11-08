@@ -25,8 +25,10 @@ export class CreditCardsPage extends BasePage {
     super(page);
     this.pageTitle = page.locator('h2').filter({ hasText: /cartões de crédito/i });
     this.pageSubtitle = page.locator('p').filter({ hasText: /gestão de faturas/i });
-    // Corrigido conforme US-CRD-01: utilizando data-testid para resiliência
+    
+    // Utilizando data-testid conforme estratégia de resiliência definida na US-CRD-01
     this.newInvoiceButton = page.getByTestId('btn-new-invoice');
+    
     this.modalTitle = page.locator('h3').filter({ hasText: /nova fatura de cartão/i });
     this.descriptionInput = page.getByPlaceholder(/ex: fatura/i);
     this.dueDateInput = page.locator('input[type="date"]');
@@ -39,6 +41,9 @@ export class CreditCardsPage extends BasePage {
     await this.navigateTo('/credit-cards');
   }
 
+  /**
+   * Abre o modal de nova fatura utilizando o seletor resiliente definido no construtor.
+   */
   async openNewInvoiceModal(): Promise<void> {
     await this.newInvoiceButton.click();
     await this.modalTitle.waitFor({ state: 'visible' });

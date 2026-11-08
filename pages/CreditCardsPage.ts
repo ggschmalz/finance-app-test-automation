@@ -23,16 +23,18 @@ export class CreditCardsPage extends BasePage {
 
   constructor(page: Page) {
     super(page);
-    this.pageTitle = page.locator('h2').filter({ hasText: /cartões de crédito/i });
-    this.pageSubtitle = page.locator('p').filter({ hasText: /gestão de faturas/i });
-    // Corrigido conforme US-CRD-01: utilizando data-testid para resiliência
+    this.pageTitle = page.getByRole('heading', { name: /cartões de crédito/i });
+    this.pageSubtitle = page.getByText(/gestão de faturas/i);
+    
+    // Resilient locator using data-testid as per US-CRD-01
     this.newInvoiceButton = page.getByTestId('btn-new-invoice');
-    this.modalTitle = page.locator('h3').filter({ hasText: /nova fatura de cartão/i });
+    
+    this.modalTitle = page.getByRole('heading', { name: /nova fatura de cartão/i });
     this.descriptionInput = page.getByPlaceholder(/ex: fatura/i);
     this.dueDateInput = page.locator('input[type="date"]');
     this.submitInvoiceButton = page.getByRole('button', { name: /criar fatura/i });
-    this.invoiceCards = page.locator('div[class*="rounded-[2rem]"]').filter({ hasText: /total da fatura/i });
-    this.loadingState = page.locator('div').filter({ hasText: /sincronizando dados/i });
+    this.invoiceCards = page.locator('[data-testid="invoice-card"]');
+    this.loadingState = page.getByText(/sincronizando dados/i);
   }
 
   async goto(): Promise<void> {

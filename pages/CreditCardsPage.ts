@@ -61,7 +61,7 @@ export class CreditCardsPage extends BasePage {
   }
 
   getInvoiceCardByTitle(title: string): Locator {
-    return this.invoiceCards.filter({ hasText: title });
+    return this.invoiceCards.filter({ hasText: title }).first();
   }
 
   async togglePaymentStatus(cardLocator: Locator): Promise<void> {

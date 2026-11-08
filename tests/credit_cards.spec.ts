@@ -45,7 +45,7 @@ test.describe('US-CRD - Gestão de Cartões de Crédito e Faturas', () => {
   test('[US-CRD-01] Deve cadastrar uma nova fatura com dados válidos e renderizar o card na listagem', async ({ page }) => {
     // 1. ARRANGE
     const newInvoice: InvoiceData = {
-      description: 'Fatura Novembro 2026',
+      description: 'Fatura Outubro 2026',
       dueDate: '2026-12-10'
     };
 

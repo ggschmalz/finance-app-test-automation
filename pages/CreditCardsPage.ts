@@ -25,8 +25,10 @@ export class CreditCardsPage extends BasePage {
     super(page);
     this.pageTitle = page.locator('h2').filter({ hasText: /cartões de crédito/i });
     this.pageSubtitle = page.locator('p').filter({ hasText: /gestão de faturas/i });
-    // Updated locator to use data-testid as per US-CRD-01 requirements
+    
+    // Explicitly using data-testid as per US-CRD-01 requirements for resilience
     this.newInvoiceButton = page.getByTestId('btn-new-invoice');
+    
     this.modalTitle = page.locator('h3').filter({ hasText: /nova fatura de cartão/i });
     this.descriptionInput = page.getByPlaceholder(/ex: fatura/i);
     this.dueDateInput = page.locator('input[type="date"]');
@@ -39,7 +41,12 @@ export class CreditCardsPage extends BasePage {
     await this.navigateTo('/credit-cards');
   }
 
+  /**
+   * Opens the modal using the resilient data-testid locator.
+   * Ensures the modal is visible before proceeding.
+   */
   async openNewInvoiceModal(): Promise<void> {
+    await this.newInvoiceButton.waitFor({ state: 'visible' });
     await this.newInvoiceButton.click();
     await this.modalTitle.waitFor({ state: 'visible' });
   }

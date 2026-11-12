@@ -25,7 +25,7 @@ export class CreditCardsPage extends BasePage {
     super(page);
     this.pageTitle = page.locator('h2').filter({ hasText: /cartões de crédito/i });
     this.pageSubtitle = page.locator('p').filter({ hasText: /gestão de faturas/i });
-    this.newInvoiceButton = page.getByRole('button', { name: /nova fatura/i });
+    this.newInvoiceButton = page.getByTestId('btn-new-invoice');
     this.modalTitle = page.locator('h3').filter({ hasText: /nova fatura de cartão/i });
     this.descriptionInput = page.getByPlaceholder(/ex: fatura/i);
     this.dueDateInput = page.locator('input[type="date"]');

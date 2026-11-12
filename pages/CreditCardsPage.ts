@@ -39,6 +39,7 @@ export class CreditCardsPage extends BasePage {
   }
 
   async openNewInvoiceModal(): Promise<void> {
+    await this.newInvoiceButton.waitFor({ state: 'visible' });
     await this.newInvoiceButton.click();
     await this.modalTitle.waitFor({ state: 'visible' });
   }

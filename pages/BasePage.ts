@@ -30,9 +30,9 @@ export abstract class BasePage {
     this.headerAvatar = page.locator('header img, div[class*="group cursor-pointer"]');
     
     // Sidebar / Navigation links
-    this.navDashboardLink = page.locator('nav a, aside a').filter({ hasText: /dashboard|painel/i });
+    this.navDashboardLink = page.locator('nav a, aside a').filter({ hasText: /dashboard|painel|relatório/i });
     this.navTransactionsLink = page.locator('nav a, aside a').filter({ hasText: /transações|transactions/i });
-    this.navCreditCardsLink = page.locator('nav a, aside a').filter({ hasText: /cartão de crédito|cartoes|credit card/i });
+    this.navCreditCardsLink = page.locator('nav a, aside a').filter({ hasText: /cartão de crédito|cartões de crédito|cartoes|credit card/i });
     this.navSettingsLink = page.locator('nav a, aside a').filter({ hasText: /configurações|settings/i });
     this.navUsersLink = page.locator('nav a, aside a').filter({ hasText: /usuários|users/i });
   }

@@ -55,7 +55,7 @@ export class TransactionsPage extends BasePage {
   }
 
   async goto(): Promise<void> {
-    await this.navigateTo('/');
+    await this.navigateTo('/transactions');
   }
 
   async openNewTransactionModal(): Promise<void> {

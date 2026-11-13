@@ -1,0 +1,28 @@
+name: TypeCheck & Lint E2E Test Suite
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  typecheck:
+    name: Validate TypeScript & Playwright Config
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout Automation Repository
+        uses: actions/checkout@v7
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: 'npm'
+
+      - name: Install Dependencies & Run TypeScript Compiler Check
+        run: |
+          npm ci
+          npx tsc --noEmit
+          npx playwright test --list

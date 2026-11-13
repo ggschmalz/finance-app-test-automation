@@ -26,7 +26,7 @@ export class HomePage extends BasePage {
     this.cardSettings = page.getByTestId('card-settings');
     this.cardUsers = page.getByTestId('card-users');
     this.sidebarNav = page.locator('nav');
-    this.sidebarNavLinks = page.locator('nav a');
+    this.sidebarNavLinks = page.locator('aside nav a span.uppercase');
   }
 
   async goto(): Promise<void> {
@@ -39,7 +39,7 @@ export class HomePage extends BasePage {
   }
 
   async getSidebarLinkTexts(): Promise<string[]> {
-    await this.sidebarNav.waitFor({ state: 'visible' });
+    await this.sidebarNavLinks.first().waitFor({ state: 'visible' });
     const count = await this.sidebarNavLinks.count();
     const texts: string[] = [];
     for (let i = 0; i < count; i++) {

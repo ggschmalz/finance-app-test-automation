@@ -25,8 +25,10 @@ export class HomePage extends BasePage {
     this.cardCreditCards = page.getByTestId('card-credit-cards');
     this.cardSettings = page.getByTestId('card-settings');
     this.cardUsers = page.getByTestId('card-users');
-    this.sidebarNav = page.locator('nav');
-    this.sidebarNavLinks = page.locator('aside nav a span.uppercase');
+    
+    // Refatorado para utilizar localizadores semânticos resilientes
+    this.sidebarNav = page.getByRole('navigation');
+    this.sidebarNavLinks = this.sidebarNav.getByRole('link');
   }
 
   async goto(): Promise<void> {
@@ -38,13 +40,22 @@ export class HomePage extends BasePage {
     await cardLocator.click();
   }
 
+  /**
+   * Retorna os textos dos links da sidebar.
+   * Utiliza a contagem de elementos encontrados via getByRole para garantir resiliência.
+   */
   async getSidebarLinkTexts(): Promise<string[]> {
+    // Aguarda que pelo menos um link esteja visível na navegação
     await this.sidebarNavLinks.first().waitFor({ state: 'visible' });
+    
     const count = await this.sidebarNavLinks.count();
     const texts: string[] = [];
+    
     for (let i = 0; i < count; i++) {
       const text = await this.sidebarNavLinks.nth(i).innerText();
-      texts.push(text.trim());
+      if (text) {
+        texts.push(text.trim());
+      }
     }
     return texts;
   }

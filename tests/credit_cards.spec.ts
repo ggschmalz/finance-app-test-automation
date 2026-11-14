@@ -78,8 +78,9 @@ test.describe('US-CRD - Gestão de Cartões de Crédito e Faturas', () => {
     await creditCardsPage.createInvoice(newInvoice);
 
     // 3. ASSERT
-    expect(postRequested).toBeTruthy();
+    await expect.poll(() => postRequested).toBe(true);
     await expect(creditCardsPage.modalTitle).not.toBeVisible();
+    
     const createdCard = creditCardsPage.getInvoiceCardByTitle(newInvoice.description);
     await expect(createdCard).toBeVisible();
     await expect(createdCard.locator('text=Pendente')).toBeVisible();
@@ -288,7 +289,6 @@ test.describe('US-CRD - Gestão de Cartões de Crédito e Faturas', () => {
     const dashboardPage = new DashboardPage(page);
     await dashboardPage.setupAuthenticatedSession({ role: 'STANDARD' });
 
-    // Mock do endpoint /api/dashboard/?year=2026 incorporando fatura com vencimento em Fevereiro (mês 2)
     await page.route('**/api/dashboard/**', async (route) => {
       await route.fulfill({
         status: 200,
@@ -297,12 +297,12 @@ test.describe('US-CRD - Gestão de Cartões de Crédito e Faturas', () => {
           year: 2026,
           summary: {
             total_income: 10000.0,
-            total_expense: 3500.0, // 3000 convencional + 500 cartão
+            total_expense: 3500.0,
             balance: 6500.0
           },
           monthly_evolution: [
-            { month: 1, income: 5000.0, expense: 1500.0 }, // Compra de Janeiro não aparece aqui
-            { month: 2, income: 5000.0, expense: 2000.0 }, // Compra de Janeiro entra aqui no vencimento (+500)
+            { month: 1, income: 5000.0, expense: 1500.0 },
+            { month: 2, income: 5000.0, expense: 2000.0 },
             { month: 3, income: 0.0, expense: 0.0 },
             { month: 4, income: 0.0, expense: 0.0 },
             { month: 5, income: 0.0, expense: 0.0 },
@@ -330,7 +330,6 @@ test.describe('US-CRD - Gestão de Cartões de Crédito e Faturas', () => {
     await expect(dashboardPage.expenseCard).toBeVisible();
     await expect(dashboardPage.balanceCard).toBeVisible();
 
-    // Validar categoria dinâmica Cartão de Crédito
     const creditCardCategory = page.locator('text=Cartão de Crédito');
     await expect(creditCardCategory).toBeVisible();
   });

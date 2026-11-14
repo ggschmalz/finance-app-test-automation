@@ -141,7 +141,7 @@ test.describe('US-CRD - Gestão de Cartões de Crédito e Faturas', () => {
     await creditCardsPage.togglePaymentStatus(targetCard);
 
     // 3. ASSERT: Transição para Pago
-    expect(patchCalledWithPaid).toBe(true);
+    await expect.poll(() => patchCalledWithPaid).toBe(true);
     await expect(targetCard.locator('text=Pago')).toBeVisible();
     await expect(targetCard.getByRole('button', { name: /marcar como pendente/i })).toBeVisible();
   });
@@ -204,7 +204,7 @@ test.describe('US-CRD - Gestão de Cartões de Crédito e Faturas', () => {
     await detailPage.addExpense(newExpense);
 
     // 3. ASSERT
-    expect(postTxCalled).toBe(true);
+    await expect.poll(() => postTxCalled).toBe(true);
     await expect(detailPage.getExpenseRow('Supermercado Central')).toBeVisible();
     await expect(detailPage.totalAmountText).toHaveText('R$ 250.00');
   });
@@ -272,7 +272,7 @@ test.describe('US-CRD - Gestão de Cartões de Crédito e Faturas', () => {
     await detailPage.editExpense('Almoço Executivo', { amount: '180,00' });
 
     // 3. ASSERT (Edição)
-    expect(patchCalled).toBe(true);
+    await expect.poll(() => patchCalled).toBe(true);
     await expect(detailPage.totalAmountText).toHaveText('R$ 180.00');
 
     // 4. ACT (Exclusão)

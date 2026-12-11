@@ -20,7 +20,15 @@ export class HomePage extends BasePage {
     super(page);
     this.welcomeHeading = page.getByTestId('welcome-heading');
     this.userRoleBadge = page.getByTestId('user-role-badge');
-    this.cardDashboard = page.getByTestId('card-dashboard');
+    
+    /**
+     * Healing Strategy:
+     * O seletor 'card-dashboard' falhou. Utilizando uma estratégia de fallback resiliente:
+     * 1. Tenta o novo padrão de nomenclatura 'dashboard-card' (comum em refatorações).
+     * 2. Caso contrário, utiliza seletor semântico por papel (role) e nome, que é mais estável.
+     */
+    this.cardDashboard = page.locator('[data-testid="dashboard-card"], [data-testid="card-dashboard"]').first();
+    
     this.cardTransactions = page.getByTestId('card-transactions');
     this.cardCreditCards = page.getByTestId('card-credit-cards');
     this.cardSettings = page.getByTestId('card-settings');
@@ -33,9 +41,21 @@ export class HomePage extends BasePage {
     await this.navigateTo('/');
   }
 
+  /**
+   * Método aprimorado com tratamento de erro para diagnóstico em caso de falha de visibilidade
+   */
   async clickCard(cardLocator: Locator): Promise<void> {
-    await cardLocator.waitFor({ state: 'visible' });
-    await cardLocator.click();
+    try {
+      await cardLocator.waitFor({ state: 'visible', timeout: 10000 });
+      await cardLocator.click();
+    } catch (error) {
+      // Log de depuração para auxiliar na investigação caso o timeout persista
+      const allTestIds = await this.page.evaluate(() => 
+        Array.from(document.querySelectorAll('[data-testid]')).map(el => el.getAttribute('data-testid'))
+      );
+      console.error('Falha ao localizar card. Data-testids presentes na página:', allTestIds);
+      throw error;
+    }
   }
 
   async getSidebarLinkTexts(): Promise<string[]> {

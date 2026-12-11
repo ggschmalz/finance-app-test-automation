@@ -49,15 +49,16 @@ test.describe('US-TRN - Gestão de Transações Financeiras', () => {
   });
 
   test('[US-TRN-05] Deve filtrar a listagem de transações dinamicamente através do campo de busca', async () => {
-    // 1. ARRANGE: Campo de busca visível
-    await expect(transactionsPage.searchInput).toBeVisible();
+    // 1. ARRANGE: Campo de busca visível (Utilizando seletor robusto conforme US-TRN-05)
+    const searchInput = transactionsPage.page.getByTestId('search-input');
+    await expect(searchInput).toBeVisible();
 
     // 2. ACT: Digitar termo de busca específico
     const searchFilter = 'Aluguel';
     await transactionsPage.searchTransaction(searchFilter);
 
     // 3. ASSERT: O valor do input deve coincidir com o filtro
-    await expect(transactionsPage.searchInput).toHaveValue(searchFilter);
+    await expect(searchInput).toHaveValue(searchFilter);
   });
 
   test('[US-TRN-06] Deve disparar modal de confirmação ao tentar fechar formulário com alterações não salvas (Dirty State)', async () => {

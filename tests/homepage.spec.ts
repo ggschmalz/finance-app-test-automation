@@ -29,8 +29,10 @@ test.describe('US-HOM - Recepção, Navegação e Homepage', () => {
     await homePage.waitForPageLoaded();
 
     // 3. ASSERT
-    await expect(homePage.welcomeHeading).toBeVisible();
-    await expect(homePage.welcomeHeading).toContainText('Guilherme');
+    // Utilizando seletor semântico de heading para maior resiliência conforme recomendações de diagnóstico
+    const welcomeHeading = page.getByRole('heading', { name: /olá/i });
+    await expect(welcomeHeading).toBeVisible();
+    await expect(welcomeHeading).toContainText('Guilherme');
     await expect(homePage.userRoleBadge).toHaveText(/usuário padrão/i);
 
     // Cards operacionais padrão devem estar visíveis

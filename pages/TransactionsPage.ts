@@ -35,7 +35,8 @@ export class TransactionsPage extends BasePage {
 
   constructor(page: Page) {
     super(page);
-    this.newTransactionButton = page.getByRole('button', { name: /nova transação|new transaction|\+ nova/i });
+    // Corrigido conforme US-TRN-01: Priorizando data-testid estável e mantendo fallback semântico
+    this.newTransactionButton = page.getByTestId('btn-new-transaction').or(page.getByRole('button', { name: /nova transação|new transaction|\+ nova/i }));
     this.modalTitle = page.locator('[data-testid="modal-title"], h3:has-text("Lançar Nova Transação")');
     this.descriptionInput = page.getByTestId('input-description').or(page.getByLabel(/descrição/i));
     this.amountInput = page.getByTestId('input-amount').or(page.getByLabel(/valor/i));
@@ -59,6 +60,8 @@ export class TransactionsPage extends BasePage {
   }
 
   async openNewTransactionModal(): Promise<void> {
+    // Garantir visibilidade antes da interação
+    await this.newTransactionButton.waitFor({ state: 'visible' });
     await this.newTransactionButton.click();
   }
 

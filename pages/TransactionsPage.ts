@@ -35,8 +35,8 @@ export class TransactionsPage extends BasePage {
 
   constructor(page: Page) {
     super(page);
-    // Utilizando data-testid como prioridade para resiliência, mantendo fallback semântico
-    this.newTransactionButton = page.getByTestId('btn-new-transaction').or(page.getByRole('button', { name: /nova transação|new transaction|\+ nova/i }));
+    // Updated selector to prioritize data-testid for resilience, falling back to role/text patterns
+    this.newTransactionButton = page.getByTestId('btn-new-transaction').or(page.getByRole('button', { name: /nova transação|new transaction|\+ nova|adicionar/i }));
     this.modalTitle = page.locator('[data-testid="modal-title"], h3:has-text("Lançar Nova Transação")');
     this.descriptionInput = page.getByTestId('input-description').or(page.getByLabel(/descrição/i));
     this.amountInput = page.getByTestId('input-amount').or(page.getByLabel(/valor/i));

@@ -35,7 +35,7 @@ export class TransactionsPage extends BasePage {
 
   constructor(page: Page) {
     super(page);
-    // Updated locator to prioritize data-testid as per US-TRN-01 requirements, with fallback to semantic role
+    // Utilizando data-testid como prioridade para resiliência, mantendo fallback semântico
     this.newTransactionButton = page.getByTestId('btn-new-transaction').or(page.getByRole('button', { name: /nova transação|new transaction|\+ nova/i }));
     this.modalTitle = page.locator('[data-testid="modal-title"], h3:has-text("Lançar Nova Transação")');
     this.descriptionInput = page.getByTestId('input-description').or(page.getByLabel(/descrição/i));
@@ -60,8 +60,6 @@ export class TransactionsPage extends BasePage {
   }
 
   async openNewTransactionModal(): Promise<void> {
-    // Ensure element is visible and stable before interaction
-    await this.newTransactionButton.waitFor({ state: 'visible' });
     await this.newTransactionButton.click();
   }
 
